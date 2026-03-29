@@ -1,0 +1,31 @@
+# Maven
+/target/
+/.mvn/
+
+# IntelliJ
+/.idea/
+*.iml
+
+# VS Code
+/.vscode/
+
+# Eclipse
+/.classpath
+/.project
+/.settings/
+
+# Logs
+*.log
+
+# Build
+*.class
+*.jar
+*.war
+*.ear
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
